@@ -22,3 +22,13 @@ Replace the placeholder with the saved project name, then paste this prompt into
     Saved project: <SAVED_PROJECT_NAME>
 
     In the Codex desktop app, find the saved project whose name exactly matches Saved project. Create one local task in that project, name it exactly "Chief of Staff", pin it, and send this initial message to that task: "Use $bootstrap-chief-of-staff to discover my current work and initialize this Chief of Staff vault." Do not create a projectless task, install connectors, send external messages, or create any additional task. Report the linked Chief of Staff task after the message is accepted.
+
+## Skills
+
+| Skill | Use it for |
+| --- | --- |
+| `$bootstrap-chief-of-staff` | Run onboarding or refresh the Chief's responsibilities, priorities, sources, and preferences. |
+| `$check-in` | Refresh live work, surface blockers and pending asks, and identify what can run next. |
+| `$plan-overview` | See a read-only portfolio snapshot of active projects, owners, blockers, and next actions. |
+| `$end-of-day-summary` | Reconcile the day's work, reviews, blockers, and next steps. |
+| `$chief-of-staff` | Scope, delegate, steer, inspect, and close authorized work through Codex worker tasks. |
