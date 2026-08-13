@@ -1,0 +1,6 @@
+interface:
+  display_name: "Bootstrap Chief of Staff"
+  short_description: "Discover current work and initialize the vault"
+  default_prompt: "Use $bootstrap-chief-of-staff to discover my current work and initialize this Chief of Staff vault."
+policy:
+  allow_implicit_invocation: false

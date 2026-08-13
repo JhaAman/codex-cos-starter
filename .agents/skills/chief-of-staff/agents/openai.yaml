@@ -1,0 +1,6 @@
+interface:
+  display_name: "Chief of Staff"
+  short_description: "Coordinate projects and Codex worker tasks"
+  default_prompt: "Use $chief-of-staff to coordinate this workstream."
+policy:
+  allow_implicit_invocation: false

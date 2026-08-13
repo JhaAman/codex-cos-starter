@@ -1,0 +1,4 @@
+interface:
+  display_name: "End-of-Day Summary"
+  short_description: "Summarize today's material work and actions"
+  default_prompt: "Use $end-of-day-summary to summarize today's material work."

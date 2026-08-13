@@ -1,0 +1,14 @@
+scenario,expected_direct_messages,expected_action
+validated dependency ready,one DEPENDENCY_READY,dependent verifies and records downstream use task-locally; no reply
+dependency consumed,none,record verification and downstream use task-locally; no reply
+dependency messaging unavailable,none,record the unsent handoff task-locally for pull discovery
+duplicate platform delivery,none,no-op without reapplying the artifact
+stale ledger after downstream work,none,reconcile ledger from task-local evidence
+external wait,none,worker owns monitoring and records progress task-locally
+user answer relay,one Chief-to-worker answer,worker records leaving NEEDS_USER task-locally and sends nothing back
+unrelated worker,none,reconcile locally without sending
+completed recipient,none,reconcile locally without sending
+abandoned recipient,none,reconcile locally without sending
+superseded recipient,none,reconcile locally without sending
+archived recipient,none,reconcile locally without sending
+recipient with no remaining action,none,reconcile locally without sending

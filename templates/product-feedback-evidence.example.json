@@ -1,0 +1,87 @@
+{
+  "base_revision": 0,
+  "channel": {
+    "id": "CHANNEL_EXAMPLE",
+    "name": "#product-feedback"
+  },
+  "checked_at": "2099-08-05T20:00:00Z",
+  "mode": "full",
+  "discovery": {
+    "complete": true,
+    "error": null,
+    "from_ts": "4087051200.000000",
+    "max_roots": 200,
+    "next_cursor": null,
+    "page_count": 1,
+    "root_count": 1,
+    "through_ts": "4089643200.000000"
+  },
+  "recheck": {
+    "complete": true,
+    "error": null,
+    "max_threads": 200,
+    "next_cursor": null,
+    "selected_count": 0
+  },
+  "schema_version": 1,
+  "threads": [
+    {
+      "acknowledgement": {
+        "acknowledged": false,
+        "at": null,
+        "by": null,
+        "evidence_url": null
+      },
+      "disposition": {
+        "at": null,
+        "evidence_url": null,
+        "kind": null
+      },
+      "discovered": true,
+      "github": {
+        "checked": true,
+        "complete": true,
+        "error": null
+      },
+      "implementation": {
+        "delivery_state": null,
+        "state": null,
+        "updated_at": null,
+        "url": null
+      },
+      "known_open": false,
+      "last_progress_at": "2099-07-10T18:00:00Z",
+      "linear": {
+        "assignee": null,
+        "checked": true,
+        "complete": true,
+        "error": null,
+        "id": null,
+        "status": null,
+        "updated_at": null,
+        "url": null
+      },
+      "owner": null,
+      "permalink": "https://example.invalid/slack/thread/example",
+      "reporter": {
+        "id": "USER_EXAMPLE",
+        "name": "Example reporter"
+      },
+      "reporter_communication": {
+        "at": null,
+        "authorized_by": null,
+        "evidence_url": null,
+        "resolved": false,
+        "waived": false
+      },
+      "slack": {
+        "checked": true,
+        "complete": true,
+        "error": null,
+        "unavailable": false
+      },
+      "summary": "One-line issue summary; do not copy the full Slack message",
+      "thread_ts": "4087389600.000000"
+    }
+  ]
+}

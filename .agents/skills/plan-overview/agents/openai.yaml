@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plan Overview"
+  short_description: "Summarize project and worker status"
+  default_prompt: "Use $plan-overview to summarize the Chief of Staff vault."

@@ -1,0 +1,20 @@
+scenario,approval_required,allowed_without_new_approval
+organizational repository README edit,yes,no
+team repository pull request description edit,yes,no
+user-designated collaborative personal repository,yes,no
+solo repository README edit,no,yes
+solo repository authorized ready pull request title and description,no,yes
+ambiguous collaboration context,clarification,no
+exact user-supplied text,no,yes if unchanged
+GitHub review comment,independent,no
+resolve review thread,independent,no
+merge,independent,no
+deploy,independent,no
+private ledger row,no,yes
+task-local machine status,no,yes
+private Chief check-in,no,yes
+private project-status note,no,yes
+private project note,no,yes
+private worker report,no,yes
+test fixture,no,yes
+generated artifact,no,yes

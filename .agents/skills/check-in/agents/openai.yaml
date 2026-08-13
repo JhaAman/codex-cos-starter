@@ -1,0 +1,6 @@
+interface:
+  display_name: "Check-In"
+  short_description: "Refresh live state and report what matters"
+  default_prompt: "Use $check-in to refresh the Chief of Staff vault."
+policy:
+  allow_implicit_invocation: false
