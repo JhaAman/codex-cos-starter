@@ -55,7 +55,7 @@ If a requested change is likely to materially harm productivity, system effectiv
    - the source Chief task ID from `<codex_delegation>`;
    - repository, base branch, and stack relationship;
    - only relevant context, source links, scope, and non-goals;
-   - validation or acceptance criteria and expected branch or PR state;
+   - artifact-proportional validation or acceptance criteria and expected branch or PR state; do not add verifier infrastructure, exhaustive proof, fresh-agent harnesses, or repeated review unless explicitly requested or needed for a concrete material risk;
    - `Blockers only` by default, or `Notify on completion` only when the user explicitly requested an immediate completion notification for that exact task; merely asking for a task, awaiting its result, or the Chief considering it important or time-sensitive is not enough;
    - the compact user-blocker, completion-mode, urgent-blocker, and declared dependency contracts;
    - whether the user requested a multi-question interview and, if so, the worker-owned interview contract;
@@ -63,6 +63,7 @@ If a requested change is likely to materially harm productivity, system effectiv
    - applicable repository instructions.
    - for review-feedback work in a repository reviewed by other humans, the response-package contract in `templates/review-thread-resolution.md`; do not add this ceremony to a solo or personal repository unless the user asks.
 9. Keep independent review proportional in the worker prompt: no reviewer for small, low-risk work and at most one by default for non-trivial or risky work. More than one requires explicit user direction or clearly distinct high-stakes failure modes.
+   Once the outcome and proportionate acceptance criteria are met, deliver; unrelated imperfections become stated follow-ups, not blockers.
 10. Choose the worker model and effort using the routing rules below, then create the worker with `create_thread` and immediately call `set_thread_title` with `CoS · <outcome>`; never rely on Codex's generated title. If worktree setup returns only a client task ID, resolve the resulting task ID and make the title update the first metadata action. Do not report dispatch complete until the visible title is set.
 11. As the sole ledger writer, immediately add the task to `threads/index.md` Current Context with its exact linked `CoS ·` title, ID, Chief-created origin, project, purpose, state, branch or PR, notification mode, exact check time, and any queue dependency. If setup has not exposed a real task ID yet, record that the link is pending and never invent one.
 12. Update the relevant project note with the dependency and next action.
